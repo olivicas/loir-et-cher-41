@@ -380,16 +380,6 @@
     "season": ""
   },
   {
-    "title": "Atelier poterie-céramique à Boursay",
-    "city": "Boursay",
-    "desc": "",
-    "startDate": "2026-11-30",
-    "endDate": "2026-11-30",
-    "url": "https://data.datatourisme.fr/15/80abc417-ed4a-39ee-8767-d39a9cd71b57",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Exposition « À la découverte de la science-fiction » à Selommes",
     "city": "Selommes",
     "desc": "",
@@ -726,6 +716,16 @@
     "startDate": "2026-12-13",
     "endDate": "2026-12-13",
     "url": "https://data.datatourisme.fr/15/dff6d9fb-9153-3015-9307-ae2cb45e79a1",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Atelier poterie-céramique à Boursay",
+    "city": "Boursay",
+    "desc": "",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-14",
+    "url": "https://data.datatourisme.fr/15/80abc417-ed4a-39ee-8767-d39a9cd71b57",
     "category": "Événement",
     "season": ""
   },
