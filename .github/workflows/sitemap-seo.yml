@@ -1,0 +1,25 @@
+name: Sitemap SEO
+on:
+  push:
+    paths:
+      - '**.html'
+      - 'scripts/update_sitemap.py'
+      - '.github/workflows/sitemap-seo.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sitemap:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_sitemap.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sitemap.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualiser automatiquement le sitemap"
+            git push
+          fi
