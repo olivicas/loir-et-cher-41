@@ -80,31 +80,14 @@ select option {
 <section id="dossier-noel" class="py-8 bg-[#f7f5ef]"><div class="max-w-7xl mx-auto px-4"><div class="rounded-2xl bg-[#173f32] text-white p-7 md:p-10"><p class="text-amber-300 text-xs uppercase tracking-widest font-bold">Dossier spécial • Décembre 2026</p><h2 class="text-3xl md:text-4xl mt-3">La magie de Noël dans le 41</h2><p class="mt-3">Marchés de Noël, châteaux illuminés et sorties en famille : préparez vos fêtes dans le Loir-et-Cher.</p><a class="inline-block mt-5 bg-amber-300 text-emerald-950 rounded-xl px-5 py-3 font-bold" href="noel-2026-loir-et-cher.html">Découvrir le dossier de Noël →</a></div></div></section>
 <section id="a-la-une" class="py-12 md:py-16 bg-white" aria-labelledby="une-titre">
  <div class="max-w-7xl mx-auto px-4">
-  <div class="flex flex-wrap items-end justify-between gap-3 mb-6"><div><p class="text-xs font-bold uppercase tracking-[.2em] text-amber-700">À découvrir maintenant</p><h2 id="une-titre" class="text-3xl md:text-4xl mt-2" style="color:var(--forest)">À la une</h2></div><span class="text-sm text-stone-500">Dernier article</span></div>
+  <div class="flex flex-wrap items-end justify-between gap-3 mb-6"><div><p class="text-xs font-bold uppercase tracking-[.2em] text-amber-700">À découvrir maintenant</p><h2 id="une-titre" class="text-3xl md:text-4xl mt-2" style="color:var(--forest)">À la une</h2></div><span class="text-sm text-stone-500">Le 41 autrefois</span></div>
   <article class="card overflow-hidden grid md:grid-cols-2" id="une-article">
-   <img id="une-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Aignan_from_castle.JPG?width=1280" alt="Saint-Aignan vu depuis son château" class="w-full h-64 md:h-full min-h-[260px] object-cover" loading="lazy">
-   <div class="p-6 md:p-10 flex flex-col justify-center"><p id="une-categorie" class="text-xs font-bold uppercase tracking-wider text-amber-700">Focus ville · Saint-Aignan</p><h3 id="une-article-titre" class="text-2xl md:text-3xl mt-3" style="color:var(--forest)">Saint-Aignan, une cité médiévale au bord du Cher</h3><p id="une-resume" class="text-stone-600 mt-4 leading-relaxed">Découvrez le château Renaissance, la collégiale romane, les ruelles anciennes et les promenades au bord du Cher.</p><div><a id="une-lien" href="saint-aignan.html" class="inline-block mt-5 rounded-xl bg-emerald-900 text-white px-6 py-3 font-bold hover:bg-emerald-800">Lire l’article →</a></div><p id="une-credit" class="text-xs text-stone-500 mt-4">Photo : Raminagrobis / <a class="underline" href="https://commons.wikimedia.org/wiki/File:Saint_Aignan_from_castle.JPG">Wikimedia Commons</a> · <a class="underline" href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a> (affichage recadré).</p></div>
+   <img id="une-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/VFIL_Loir%26Cher_1928.jpg?width=900" alt="Carte du réseau ferroviaire du Loir-et-Cher en 1928" class="w-full h-64 md:h-full min-h-[260px] object-contain bg-[#e9e4d8]" loading="lazy">
+   <div class="p-6 md:p-10 flex flex-col justify-center"><p id="une-categorie" class="text-xs font-bold uppercase tracking-wider text-amber-700">Le 41 autrefois · Vendômois</p><h3 id="une-article-titre" class="text-2xl md:text-3xl mt-3" style="color:var(--forest)">Quand le petit train traversait nos villages</h3><p id="une-resume" class="text-stone-600 mt-4 leading-relaxed">Au début du XXe siècle, le petit train à vapeur reliait Vendôme à Mondoubleau. Surnommé le tacot, il desservait les villages du Vendômois, notamment Villiers-sur-Loir et Mazangé.</p><div><a id="une-lien" href="autrefois.html#tramway-vendomois" class="inline-block mt-5 rounded-xl bg-emerald-900 text-white px-6 py-3 font-bold hover:bg-emerald-800">Lire l’article →</a></div><p id="une-credit" class="text-xs text-stone-500 mt-4">Carte de 1928 · <a class="underline" href="https://commons.wikimedia.org/wiki/File:VFIL_Loir%26Cher_1928.jpg">Wikimedia Commons</a> · Domaine public</p></div>
   </article>
  </div>
 </section>
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-  // A dated article card anywhere on the home page can become the featured article.
-  const cards = Array.from(document.querySelectorAll('main article[data-published], section:not(#a-la-une) article[data-published]')).filter(a => Number.isFinite(Date.parse(a.dataset.published)) && Date.parse(a.dataset.published) <= Date.now() && a.querySelector('h3') && a.querySelector('img') && a.querySelector('a[href$=".html"]'));
-  cards.sort((a,b)=>Date.parse(b.dataset.published)-Date.parse(a.dataset.published));
-  const card = cards[0] || Array.from(document.querySelectorAll('#insolite article')).pop();
-  if (!card) return;
-  const img=card.querySelector('img'), title=card.querySelector('h3'), link=card.querySelector('a[href$=".html"]'), category=card.querySelector('p.uppercase'), summary=card.querySelector('p.text-stone-600'), credit=card.querySelector('p.text-xs.text-stone-500, figcaption.text-xs.text-stone-500');
-  if (!img || !title || !link || !summary || !credit) return;
-  document.getElementById('une-photo').src=img.src;
-  document.getElementById('une-photo').alt=img.alt;
-  document.getElementById('une-article-titre').textContent=title.textContent;
-  document.getElementById('une-lien').href=link.href;
-  document.getElementById('une-resume').textContent=summary.textContent;
-  document.getElementById('une-categorie').textContent=category ? category.textContent : 'À découvrir';
-  document.getElementById('une-credit').replaceChildren(...Array.from(credit.childNodes).map(n=>n.cloneNode(true)));
-});
-</script>
+
 
 
 
