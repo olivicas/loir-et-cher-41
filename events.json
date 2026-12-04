@@ -330,16 +330,6 @@
     "season": ""
   },
   {
-    "title": "Abbaye on Ice à Vendôme",
-    "city": "Vendôme",
-    "desc": "",
-    "startDate": "2026-11-28",
-    "endDate": "2026-12-03",
-    "url": "https://data.datatourisme.fr/15/4b2d6efd-28aa-3023-ac30-47494f3646dc",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Des Lyres d'Hiver, un Noël magique à Blois",
     "city": "Blois",
     "desc": "",
@@ -400,16 +390,6 @@
     "season": ""
   },
   {
-    "title": "Chicago Blues Festival 2026",
-    "city": "Romorantin-Lanthenay",
-    "desc": "",
-    "startDate": "2026-12-03",
-    "endDate": "2026-12-03",
-    "url": "https://data.datatourisme.fr/15/ade20340-f0c3-36b9-8831-62dfb467e52b",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Marché de producteurs à Lancé",
     "city": "Lancé",
     "desc": "",
@@ -420,7 +400,7 @@
     "season": ""
   },
   {
-    "title": "Nuits du Donjon à Montrichard",
+    "title": "Nuits du Donjon de Noël à Montrichard",
     "city": "Montrichard Val de Cher",
     "desc": "",
     "startDate": "2026-12-05",
@@ -456,6 +436,16 @@
     "startDate": "2026-12-05",
     "endDate": "2026-12-05",
     "url": "https://data.datatourisme.fr/15/e0256f20-c35f-33ef-a042-a52359e9d5dd",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Abbaye on Ice à Vendôme",
+    "city": "Vendôme",
+    "desc": "",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-13",
+    "url": "https://data.datatourisme.fr/15/4b2d6efd-28aa-3023-ac30-47494f3646dc",
     "category": "Événement",
     "season": ""
   },
@@ -496,6 +486,16 @@
     "startDate": "2026-12-06",
     "endDate": "2026-12-06",
     "url": "https://data.datatourisme.fr/15/2cea5efb-254b-32e5-957c-8dde72f9e03c",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Randonnée pédestre à Mazangé",
+    "city": "Mazangé",
+    "desc": "",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-06",
+    "url": "https://data.datatourisme.fr/15/c4b16ca0-29a1-3113-95dd-d77b4bc1c8af",
     "category": "Événement",
     "season": ""
   },
@@ -920,6 +920,16 @@
     "season": ""
   },
   {
+    "title": "Noël à Troglo Dégusto - Jeu \"La recette de Léandre le pâtissier\"",
+    "city": "Montrichard Val de Cher",
+    "desc": "",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-23",
+    "url": "https://data.datatourisme.fr/15/015ff5e8-cdd0-39d8-84df-69d5bea88b9d",
+    "category": "Événement",
+    "season": ""
+  },
+  {
     "title": "ESSAI SALBRIS",
     "city": "Salbris",
     "desc": "",
@@ -1306,6 +1316,26 @@
     "startDate": "2027-10-10",
     "endDate": "2027-10-10",
     "url": "https://data.datatourisme.fr/15/be37c8e1-520d-3933-a226-b32b0e20d009",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Maxi trouille à troglo degusto à bourré",
+    "city": "Montrichard Val de Cher",
+    "desc": "",
+    "startDate": "2027-10-29",
+    "endDate": "2027-10-31",
+    "url": "https://data.datatourisme.fr/15/06a74750-8ba1-3e48-bcef-59bd3580dc84",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Mini peur à troglo degusto à bourré",
+    "city": "Montrichard Val de Cher",
+    "desc": "",
+    "startDate": "2027-10-29",
+    "endDate": "2027-10-31",
+    "url": "https://data.datatourisme.fr/15/fdd1b8b8-02f6-3837-8434-0862de45cd84",
     "category": "Événement",
     "season": ""
   },
