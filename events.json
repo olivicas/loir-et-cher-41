@@ -250,6 +250,16 @@
     "season": ""
   },
   {
+    "title": "Visite guidée Exposition Max Ernst",
+    "city": "Chaumont-sur-Loire",
+    "desc": "",
+    "startDate": "2026-11-02",
+    "endDate": "2026-12-31",
+    "url": "https://data.datatourisme.fr/15/f05728c1-9c11-319d-93f4-d986d2cc145e",
+    "category": "Événement",
+    "season": ""
+  },
+  {
     "title": "Visite insolite du château royal de Blois",
     "city": "Blois",
     "desc": "",
@@ -386,16 +396,6 @@
     "startDate": "2026-12-01",
     "endDate": "2026-12-31",
     "url": "https://data.datatourisme.fr/15/7c723ff6-355b-3ef7-9152-f3a1f1aa8437",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Marché de producteurs à Lancé",
-    "city": "Lancé",
-    "desc": "",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-04",
-    "url": "https://data.datatourisme.fr/15/c5b7a778-4a58-3097-a87f-046373dd4699",
     "category": "Événement",
     "season": ""
   },
@@ -636,6 +636,16 @@
     "startDate": "2026-12-12",
     "endDate": "2026-12-12",
     "url": "https://data.datatourisme.fr/15/afe89a83-62c8-346e-8242-b232ad4b4c62",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Week-end de Noël à Vernou-en-Sologne",
+    "city": "Vernou-en-Sologne",
+    "desc": "",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-13",
+    "url": "https://data.datatourisme.fr/15/4eb91092-09a7-3904-b12e-2ac3a8d75f2e",
     "category": "Événement",
     "season": ""
   },
@@ -890,6 +900,16 @@
     "season": ""
   },
   {
+    "title": "Exposition \"L'eau, une ressource à partager\"",
+    "city": "La Chaussée-Saint-Victor",
+    "desc": "",
+    "startDate": "2026-12-21",
+    "endDate": "2026-12-31",
+    "url": "https://data.datatourisme.fr/15/a756f502-7d10-355a-94c1-6009fdec7f04",
+    "category": "Événement",
+    "season": ""
+  },
+  {
     "title": "Le Secret de Paul - Escape Game sur la Loire",
     "city": "Blois",
     "desc": "",
@@ -906,6 +926,16 @@
     "startDate": "2026-12-21",
     "endDate": "2026-12-24",
     "url": "https://data.datatourisme.fr/15/0793c8c8-27c1-38e0-b7e4-b6eed0b9683c",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Marché d'avant-Noël",
+    "city": "Lamotte-Beuvron",
+    "desc": "",
+    "startDate": "2026-12-22",
+    "endDate": "2026-12-22",
+    "url": "https://data.datatourisme.fr/15/550c6569-6c05-3525-a38d-98eb59eb2a09",
     "category": "Événement",
     "season": ""
   },
@@ -1116,6 +1146,16 @@
     "startDate": "2027-03-18",
     "endDate": "2027-03-18",
     "url": "https://data.datatourisme.fr/15/6a14446b-2bb8-324c-9a41-d5e629590d11",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Terre de Feux",
+    "city": "Lamotte-Beuvron",
+    "desc": "",
+    "startDate": "2027-03-19",
+    "endDate": "2027-03-20",
+    "url": "https://data.datatourisme.fr/15/e21663cb-d075-30e8-ab8c-adda12c153f9",
     "category": "Événement",
     "season": ""
   },
