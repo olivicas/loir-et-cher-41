@@ -310,22 +310,22 @@
     "season": ""
   },
   {
-    "title": "Exposition « L'Atelier du sensible »  à Montoire-sur-le Loir",
-    "city": "Montoire-sur-le-Loir",
-    "desc": "",
-    "startDate": "2026-11-24",
-    "endDate": "2026-12-05",
-    "url": "https://data.datatourisme.fr/15/49481653-287a-3fd9-9bcb-aa415778790b",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Noël au château de Chaumont-sur-Loire - Chasse au trésor",
     "city": "Chaumont-sur-Loire",
     "desc": "",
     "startDate": "2026-11-28",
     "endDate": "2026-12-31",
     "url": "https://data.datatourisme.fr/15/7440dc8b-88dd-36f8-a862-4d557937d66d",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Visite guidée: Un Noël inattendu",
+    "city": "Chaumont-sur-Loire",
+    "desc": "",
+    "startDate": "2026-11-28",
+    "endDate": "2026-12-31",
+    "url": "https://data.datatourisme.fr/15/16944aec-19c7-387f-807f-781f1bc1536e",
     "category": "Événement",
     "season": ""
   },
@@ -410,36 +410,6 @@
     "season": ""
   },
   {
-    "title": "Marché de Noël à Villedieu-le-Château",
-    "city": "Villedieu-le-Château",
-    "desc": "",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "url": "https://data.datatourisme.fr/15/bf92989b-9f34-3e34-9095-1dd9429f12ad",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Visite guidée à la table de Chambord : vestiges et secrets de cuisine",
-    "city": "Chambord",
-    "desc": "",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "url": "https://data.datatourisme.fr/15/749e9900-6f2a-3855-8318-109c9e1e0e7c",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Balade hivernale avec l'Observatoire Loire",
-    "city": "La Chaussée-Saint-Victor",
-    "desc": "",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "url": "https://data.datatourisme.fr/15/e0256f20-c35f-33ef-a042-a52359e9d5dd",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Abbaye on Ice à Vendôme",
     "city": "Vendôme",
     "desc": "",
@@ -456,16 +426,6 @@
     "startDate": "2026-12-05",
     "endDate": "2026-12-13",
     "url": "https://data.datatourisme.fr/15/2d21d505-3a0f-3f15-b467-36ac0fc7923c",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Concerts Candlelight  au château royal de Blois",
-    "city": "Blois",
-    "desc": "",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "url": "https://data.datatourisme.fr/15/68fb2c59-9bc1-3f64-a033-1e91b4809d19",
     "category": "Événement",
     "season": ""
   },
@@ -616,6 +576,16 @@
     "startDate": "2026-12-12",
     "endDate": "2026-12-13",
     "url": "https://data.datatourisme.fr/15/266d8af1-fa21-3749-a31a-ea09c5fc8c9f",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Visite guidée à la table de Chambord : vestiges et secrets de cuisine",
+    "city": "Chambord",
+    "desc": "",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-13",
+    "url": "https://data.datatourisme.fr/15/749e9900-6f2a-3855-8318-109c9e1e0e7c",
     "category": "Événement",
     "season": ""
   },
@@ -856,6 +826,16 @@
     "startDate": "2026-12-19",
     "endDate": "2026-12-31",
     "url": "https://data.datatourisme.fr/15/5124e161-e22a-3968-a73b-8292f8dbd5be",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Concerts Candlelight  au château royal de Blois",
+    "city": "Blois",
+    "desc": "",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-19",
+    "url": "https://data.datatourisme.fr/15/68fb2c59-9bc1-3f64-a033-1e91b4809d19",
     "category": "Événement",
     "season": ""
   },
