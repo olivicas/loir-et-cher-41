@@ -430,36 +430,6 @@
     "season": ""
   },
   {
-    "title": "Visite guidée \"Un dimanche au musée\" au Château Royal de Blois",
-    "city": "Blois",
-    "desc": "",
-    "startDate": "2026-12-06",
-    "endDate": "2026-12-06",
-    "url": "https://data.datatourisme.fr/15/a6bd3a46-b3ff-372f-aa38-3e26e6be7451",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Rencontres avec le père et la mère Noël au Château de Cheverny",
-    "city": "Cheverny",
-    "desc": "",
-    "startDate": "2026-12-06",
-    "endDate": "2026-12-06",
-    "url": "https://data.datatourisme.fr/15/2cea5efb-254b-32e5-957c-8dde72f9e03c",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Randonnée pédestre à Mazangé",
-    "city": "Mazangé",
-    "desc": "",
-    "startDate": "2026-12-06",
-    "endDate": "2026-12-06",
-    "url": "https://data.datatourisme.fr/15/c4b16ca0-29a1-3113-95dd-d77b4bc1c8af",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Rencontre avec Franck Maubert : écrivain à Saint-Ouen",
     "city": "Saint-Ouen",
     "desc": "",
@@ -646,6 +616,16 @@
     "startDate": "2026-12-13",
     "endDate": "2026-12-13",
     "url": "https://data.datatourisme.fr/15/5dfbff5b-63a9-3530-bb16-32ee50d4dc53",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Rencontres avec le père et la mère Noël au Château de Cheverny",
+    "city": "Cheverny",
+    "desc": "",
+    "startDate": "2026-12-13",
+    "endDate": "2026-12-13",
+    "url": "https://data.datatourisme.fr/15/2cea5efb-254b-32e5-957c-8dde72f9e03c",
     "category": "Événement",
     "season": ""
   },
