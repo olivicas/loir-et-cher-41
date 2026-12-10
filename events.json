@@ -250,16 +250,6 @@
     "season": ""
   },
   {
-    "title": "Visite guidée Exposition Max Ernst",
-    "city": "Chaumont-sur-Loire",
-    "desc": "",
-    "startDate": "2026-11-02",
-    "endDate": "2026-12-31",
-    "url": "https://data.datatourisme.fr/15/f05728c1-9c11-319d-93f4-d986d2cc145e",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Visite insolite du château royal de Blois",
     "city": "Blois",
     "desc": "",
@@ -400,6 +390,26 @@
     "season": ""
   },
   {
+    "title": "Visite guidée Exposition Max Ernst",
+    "city": "Chaumont-sur-Loire",
+    "desc": "",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-31",
+    "url": "https://data.datatourisme.fr/15/f05728c1-9c11-319d-93f4-d986d2cc145e",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Un Noël d'exception au Pays des châteaux avec V-Prestige et la Fugue Enchantée",
+    "city": "Blois",
+    "desc": "",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-31",
+    "url": "https://data.datatourisme.fr/15/625512f0-3c6e-3335-a252-dfae23fc66a8",
+    "category": "Événement",
+    "season": ""
+  },
+  {
     "title": "Nuits du Donjon de Noël à Montrichard",
     "city": "Montrichard Val de Cher",
     "desc": "",
@@ -426,36 +436,6 @@
     "startDate": "2026-12-05",
     "endDate": "2026-12-13",
     "url": "https://data.datatourisme.fr/15/2d21d505-3a0f-3f15-b467-36ac0fc7923c",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "BB Bouquine à Savigny-sur-Braye",
-    "city": "Savigny-sur-Braye",
-    "desc": "",
-    "startDate": "2026-12-09",
-    "endDate": "2026-12-09",
-    "url": "https://data.datatourisme.fr/15/36f6366e-0000-387f-a456-1c78d05b4bc5",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Ciné jeunesse à Savigny-sur-Braye",
-    "city": "Savigny-sur-Braye",
-    "desc": "",
-    "startDate": "2026-12-09",
-    "endDate": "2026-12-09",
-    "url": "https://data.datatourisme.fr/15/a09c17e9-5d8a-34b8-ae05-4ebf9239c1c3",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "BB Bouquine à Montoire-sur-le Loir",
-    "city": "Montoire-sur-le-Loir",
-    "desc": "",
-    "startDate": "2026-12-09",
-    "endDate": "2026-12-09",
-    "url": "https://data.datatourisme.fr/15/a314a453-5045-3238-aabb-211be61a255f",
     "category": "Événement",
     "season": ""
   },
@@ -550,6 +530,16 @@
     "season": ""
   },
   {
+    "title": "Concert de Noël du Rotary de Vendôme à Montoire-sur-le Loir",
+    "city": "Montoire-sur-le-Loir",
+    "desc": "",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-12",
+    "url": "https://data.datatourisme.fr/15/4158e5d0-023a-37a0-ae92-1cde19bc2d63",
+    "category": "Événement",
+    "season": ""
+  },
+  {
     "title": "Sherlock Holmes, L'aventure muciale à Vendôme",
     "city": "Vendôme",
     "desc": "",
@@ -586,6 +576,16 @@
     "startDate": "2026-12-13",
     "endDate": "2026-12-13",
     "url": "https://data.datatourisme.fr/15/2cea5efb-254b-32e5-957c-8dde72f9e03c",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Concert de Noël du Rotary de Vendôme à Vendôme",
+    "city": "Vendôme",
+    "desc": "",
+    "startDate": "2026-12-13",
+    "endDate": "2026-12-13",
+    "url": "https://data.datatourisme.fr/15/d9fe788f-c63a-3bf7-a3cf-dac2692fa9c3",
     "category": "Événement",
     "season": ""
   },
@@ -776,6 +776,16 @@
     "startDate": "2026-12-19",
     "endDate": "2026-12-19",
     "url": "https://data.datatourisme.fr/15/68fb2c59-9bc1-3f64-a033-1e91b4809d19",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Noël à la Maison de la bd de Blois",
+    "city": "Blois",
+    "desc": "",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-19",
+    "url": "https://data.datatourisme.fr/15/e9a09ed4-45b3-3aa1-9c0f-2cc787399ef1",
     "category": "Événement",
     "season": ""
   },
@@ -1040,7 +1050,7 @@
     "season": ""
   },
   {
-    "title": "American Gospel by Gospel pour 100 Voix",
+    "title": "American Gospel by Gospel pour 100 Voix à Vendôme",
     "city": "Vendôme",
     "desc": "",
     "startDate": "2027-03-13",
