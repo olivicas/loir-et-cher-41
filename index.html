@@ -78,6 +78,25 @@ select option {
 
 
 
+<section id="recherche-site" class="max-w-7xl mx-auto px-4 pt-6" aria-label="Recherche sur le site">
+<div class="relative max-w-3xl mx-auto">
+<label for="e41-query" class="sr-only">Rechercher sur Échappée 41</label>
+<div class="flex items-center gap-3 bg-white border border-stone-300 rounded-full px-5 py-3 shadow-sm">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#173f32" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+<input id="e41-query" type="search" autocomplete="off" placeholder="Rechercher une ville, un article, un lieu…" class="w-full bg-transparent text-stone-800" aria-controls="e41-results">
+</div>
+<div id="e41-results" hidden class="bg-white rounded-xl border border-stone-200 mt-2 p-4"><p id="e41-status" role="status" class="text-sm text-stone-600"></p><ul id="e41-list" class="divide-y divide-stone-200"></ul></div>
+</div></section>
+<script>
+(()=>{const q=document.getElementById('e41-query'),panel=document.getElementById('e41-results'),status=document.getElementById('e41-status'),list=document.getElementById('e41-list');const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');const clean=s=>(s||'').replace(/\s+/g,' ').trim();const entries=new Map(),seen=new Set(),queue=[];let loading=false,started=false,failed=0;
+function add(url,title,body){title=clean(title);body=clean(body);if(title&&!entries.has(url))entries.set(url,{url,title,body});}
+function enqueue(href,base){try{const u=new URL(href,base);if(u.origin!==location.origin||!(/\.html$/i.test(u.pathname)||u.pathname==='/'))return;u.hash='';u.search='';if(!seen.has(u.href)){seen.add(u.href);queue.push(u.href);}}catch{}}
+function scan(doc,url,home=false){const main=doc.querySelector('main')||doc.body;if(!main)return;main.querySelectorAll('a[href]').forEach(a=>enqueue(a.getAttribute('href'),url));if(!home)add(url,main.querySelector('h1')?.textContent||doc.title,main.textContent);main.querySelectorAll('article[id],section[id]').forEach(a=>{if(home&&a.id==='recherche-site')return;const h=a.querySelector('h2,h3,h1');if(h)add(url+'#'+encodeURIComponent(a.id),h.textContent,a.textContent);});}
+function render(){const words=norm(q.value.trim()).split(/\s+/).filter(Boolean);panel.hidden=!words.length;list.replaceChildren();if(!words.length)return;const hits=[...entries.values()].map(e=>{const t=norm(e.title),b=norm(e.body);return {e,score:words.every(w=>t.includes(w)||b.includes(w))?words.reduce((n,w)=>n+(t.includes(w)?10:1),0):0};}).filter(x=>x.score).sort((a,b)=>b.score-a.score);status.textContent=(loading?'Indexation en cours… ':'')+(hits.length?hits.length+' résultat(s)':loading?'Recherche en cours…':'Aucun résultat. Essayez un autre mot-clé.')+(!loading&&failed?' Certaines pages n’ont pas pu être indexées.':'');hits.slice(0,20).forEach(({e})=>{const li=document.createElement('li'),a=document.createElement('a');a.href=e.url;a.className='block py-3 font-semibold text-emerald-900 hover:underline';a.textContent=e.title;li.append(a);list.append(li);});}
+async function load(){if(started)return;started=true;loading=true;const home=new URL('/',location.origin).href;seen.add(home);scan(document,home,true);render();try{const res=await fetch('/sitemap.xml',{cache:'no-cache'});if(res.ok){const xml=new DOMParser().parseFromString(await res.text(),'application/xml');xml.querySelectorAll('loc').forEach(n=>enqueue(n.textContent,home));}}catch{}while(queue.length){const batch=queue.splice(0,5);await Promise.all(batch.map(async url=>{try{const res=await fetch(url);if(!res.ok)throw Error();scan(new DOMParser().parseFromString(await res.text(),'text/html'),url);}catch{failed++;}}));render();}loading=false;render();}
+q.addEventListener('focus',load);q.addEventListener('input',()=>{load();render();});})();
+</script>
+
 <section id="dossier-noel" class="py-8 bg-[#f7f5ef]"><div class="max-w-7xl mx-auto px-4"><div class="rounded-2xl bg-[#173f32] text-white p-7 md:p-10"><p class="text-amber-300 text-xs uppercase tracking-widest font-bold">Dossier spécial • Décembre 2026</p><h2 class="text-3xl md:text-4xl mt-3">La magie de Noël dans le 41</h2><p class="mt-3">Marchés de Noël, châteaux illuminés et sorties en famille : préparez vos fêtes dans le Loir-et-Cher.</p><a class="inline-block mt-5 bg-amber-300 text-emerald-950 rounded-xl px-5 py-3 font-bold" href="noel-2026-loir-et-cher.html">Découvrir le dossier de Noël →</a></div></div></section>
 <section id="a-la-une" class="py-12 md:py-16 bg-white" aria-labelledby="une-titre">
  <div class="max-w-7xl mx-auto px-4">
