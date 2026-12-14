@@ -49,6 +49,23 @@ function estUnMarche(evenement) {
     return /march[eé]|market/i.test(texte);
 }
 
+function publicEventUrl(e) {
+    for (const candidate of [e.website, e.officialUrl, e.url]) {
+        try {
+            const u = new URL(candidate);
+            if (!['http:', 'https:'].includes(u.protocol)) continue;
+            if (u.hostname === 'datatourisme.fr' || u.hostname.endsWith('.datatourisme.fr')) continue;
+            return u.href;
+        } catch (_) {}
+    }
+    return '';
+}
+function eventDetails(e) {
+    const url = publicEventUrl(e);
+    const date = e.startDate && e.startDate === e.endDate ? e.startDate : '';
+    return `<details class="mt-4 text-sm"><summary class="cursor-pointer text-amber-300 font-semibold">Informations pratiques</summary><div class="mt-2 space-y-2"><p>Lieu : ${esc(e.city || 'À confirmer')}</p><p>Période : ${esc(date ? new Date(date+'T12:00:00').toLocaleDateString('fr-FR') : e.period || 'Dates à confirmer')}</p>${e.desc ? '<p>'+esc(e.desc)+'</p>' : ''}<p>Horaires et tarifs : à vérifier auprès de l’organisateur.</p>${url ? '<a class="underline text-amber-300" target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">Site d’information externe →</a>' : '<p>Site officiel non renseigné.</p>'}</div></details>`;
+}
+
 function renderEvents() {
        const f = document.querySelector('#seasonFilter').value;
        const list = events
@@ -90,14 +107,7 @@ function renderEvents() {
                 <p class="text-sm text-stone-100 mt-3">${esc(e.desc)}</p>
             ` : ''}
 
-            ${e.url && /^https?:\/\//i.test(e.url) ? `
-                <a href="${esc(e.url)}"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="inline-block mt-4 text-amber-300 font-semibold hover:underline">
-                    Voir les détails →
-                </a>
-            ` : ''}
+            ${eventDetails(e)}
         </article>
     `).join('') || '<p>Aucun rendez-vous pour ce filtre.</p>';
 }
