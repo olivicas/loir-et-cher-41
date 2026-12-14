@@ -190,16 +190,6 @@
     "season": ""
   },
   {
-    "title": "Exposition Pierre Loison (1816-1886)",
-    "city": "Mer",
-    "desc": "",
-    "startDate": "2026-09-19",
-    "endDate": "2026-12-13",
-    "url": "https://data.datatourisme.fr/15/2b84aa31-2296-3036-931e-8cf4605e797e",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Exposition à Chambord - \"Les Festins de Chambord\"",
     "city": "Chambord",
     "desc": "",
@@ -423,119 +413,9 @@
     "title": "Abbaye on Ice à Vendôme",
     "city": "Vendôme",
     "desc": "",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-13",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-20",
     "url": "https://data.datatourisme.fr/15/4b2d6efd-28aa-3023-ac30-47494f3646dc",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Nuits des lumières - Chouzy-sur-Cisse",
-    "city": "Valloire-sur-Cisse",
-    "desc": "",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-13",
-    "url": "https://data.datatourisme.fr/15/2d21d505-3a0f-3f15-b467-36ac0fc7923c",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Animal Art Salbris",
-    "city": "Salbris",
-    "desc": "",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-13",
-    "url": "https://data.datatourisme.fr/15/c238fea1-8b4e-315e-9a44-1ebcedf024d1",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Marché de Noël à la ferme à Vendôme",
-    "city": "Vendôme",
-    "desc": "",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-13",
-    "url": "https://data.datatourisme.fr/15/266d8af1-fa21-3749-a31a-ea09c5fc8c9f",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Visite guidée à la table de Chambord : vestiges et secrets de cuisine",
-    "city": "Chambord",
-    "desc": "",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-13",
-    "url": "https://data.datatourisme.fr/15/749e9900-6f2a-3855-8318-109c9e1e0e7c",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Week-end de Noël à Vernou-en-Sologne",
-    "city": "Vernou-en-Sologne",
-    "desc": "",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-13",
-    "url": "https://data.datatourisme.fr/15/4eb91092-09a7-3904-b12e-2ac3a8d75f2e",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Sherlock Holmes, L'aventure muciale à Vendôme",
-    "city": "Vendôme",
-    "desc": "",
-    "startDate": "2026-12-13",
-    "endDate": "2026-12-13",
-    "url": "https://data.datatourisme.fr/15/fd6cb70e-4f2f-3ee7-bf29-4993f7e75461",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Marché de Noël à Salbris",
-    "city": "Salbris",
-    "desc": "",
-    "startDate": "2026-12-13",
-    "endDate": "2026-12-13",
-    "url": "https://data.datatourisme.fr/15/f7d17b6a-ad16-3ee0-b7ea-21ec99196f6b",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Marché de la Vallée-de-Ronsard à Couture-sur-Loir",
-    "city": "Vallée-de-Ronsard",
-    "desc": "",
-    "startDate": "2026-12-13",
-    "endDate": "2026-12-13",
-    "url": "https://data.datatourisme.fr/15/5dfbff5b-63a9-3530-bb16-32ee50d4dc53",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Rencontres avec le père et la mère Noël au Château de Cheverny",
-    "city": "Cheverny",
-    "desc": "",
-    "startDate": "2026-12-13",
-    "endDate": "2026-12-13",
-    "url": "https://data.datatourisme.fr/15/2cea5efb-254b-32e5-957c-8dde72f9e03c",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Concert de Noël du Rotary de Vendôme à Vendôme",
-    "city": "Vendôme",
-    "desc": "",
-    "startDate": "2026-12-13",
-    "endDate": "2026-12-13",
-    "url": "https://data.datatourisme.fr/15/d9fe788f-c63a-3bf7-a3cf-dac2692fa9c3",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Marché de Noël à Couture-sur-Loir",
-    "city": "Vallée-de-Ronsard",
-    "desc": "",
-    "startDate": "2026-12-13",
-    "endDate": "2026-12-13",
-    "url": "https://data.datatourisme.fr/15/dff6d9fb-9153-3015-9307-ae2cb45e79a1",
     "category": "Événement",
     "season": ""
   },
@@ -680,6 +560,16 @@
     "season": ""
   },
   {
+    "title": "Visite guidée à la table de Chambord : vestiges et secrets de cuisine",
+    "city": "Chambord",
+    "desc": "",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-24",
+    "url": "https://data.datatourisme.fr/15/749e9900-6f2a-3855-8318-109c9e1e0e7c",
+    "category": "Événement",
+    "season": ""
+  },
+  {
     "title": "Visites guidées de la Commanderie Templière d'Arville",
     "city": "Couëtron-au-Perche",
     "desc": "",
@@ -696,6 +586,16 @@
     "startDate": "2026-12-19",
     "endDate": "2026-12-20",
     "url": "https://data.datatourisme.fr/15/fa093c0e-2247-38cc-b5dc-ea882ac8ee14",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Nuits des lumières - Chouzy-sur-Cisse",
+    "city": "Valloire-sur-Cisse",
+    "desc": "",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-27",
+    "url": "https://data.datatourisme.fr/15/2d21d505-3a0f-3f15-b467-36ac0fc7923c",
     "category": "Événement",
     "season": ""
   },
@@ -726,6 +626,16 @@
     "startDate": "2026-12-19",
     "endDate": "2026-12-19",
     "url": "https://data.datatourisme.fr/15/e9a09ed4-45b3-3aa1-9c0f-2cc787399ef1",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Rando tombola à Prunay-Cassereau",
+    "city": "Prunay-Cassereau",
+    "desc": "",
+    "startDate": "2026-12-20",
+    "endDate": "2026-12-20",
+    "url": "https://data.datatourisme.fr/15/18a0168a-422d-3ad2-91e8-0710be118129",
     "category": "Événement",
     "season": ""
   },
