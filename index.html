@@ -154,7 +154,7 @@ q.addEventListener('focus',load);q.addEventListener('input',()=>{load();render()
 <section id="incontournables" class="py-12 bg-[#eeece4]">
  <div class="max-w-7xl mx-auto px-4">
   <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-6"><div><p class="text-xs font-bold uppercase tracking-[.2em] text-amber-700">Patrimoine & découvertes</p><h2 class="text-3xl md:text-4xl mt-2" style="color:var(--forest)">Les incontournables du 41</h2></div><div id="placeFilters" class="hidden"><button class="pill active" data-filter="all">Tout voir</button><button class="pill" data-filter="chateaux">Châteaux</button><button class="pill" data-filter="nature">Nature & loisirs</button><button class="pill" data-filter="villes">Villes & villages</button></div></div>
-  <div id="placesGrid" class="grid grid-cols-2 gap-3 md:gap-5"></div><div class="text-center mt-8"><a href="incontournables.html" class="inline-block rounded-xl bg-emerald-900 text-white px-6 py-3 font-bold hover:bg-emerald-800">Voir tous les incontournables →</a></div>
+  <div id="placesGrid" class="grid grid-cols-1 gap-6"></div><div class="text-center mt-8"><a href="incontournables.html" class="inline-block rounded-xl bg-emerald-900 text-white px-6 py-3 font-bold hover:bg-emerald-800">Voir tous les incontournables →</a></div>
  </div>
 </section>
 <section id="gastronomie" class="py-10 md:py-12 px-4 bg-[#f7f5ef]">
@@ -297,7 +297,7 @@ let events=[
 ];
 
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function renderPlaces(filter='all'){const data=filter==='all'?['chambord','blois'].map(id=>places.find(p=>p.id===id)).filter(Boolean):places.filter(p=>p.type===filter).slice(0,2);document.querySelector('#placesGrid').innerHTML=data.map(p=>`<article class="card"><a class="block" href="${p.url}" target="_blank" rel="noopener noreferrer"><img decoding="async" loading="lazy" class="h-28 sm:h-40 w-full object-cover" src="${p.img}" alt="${esc(p.name)}"><div class="p-3 md:p-4"><h3 class="text-base md:text-lg font-bold">${esc(p.name)}</h3><span class="text-xs text-stone-600">${esc(p.city)}</span></div></a></article>`).join('')}
+function renderPlaces(filter='all'){const data=filter==='all'?['chambord','blois'].map(id=>places.find(p=>p.id===id)).filter(Boolean):places.filter(p=>p.type===filter).slice(0,2);document.querySelector('#placesGrid').innerHTML=data.map(p=>`<article class="card overflow-hidden md:flex"><figure class="m-0 w-full md:w-2/5 shrink-0"><a class="block" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><img decoding="async" loading="lazy" class="block w-full h-auto" src="${esc(p.img)}" alt="${esc(p.name)}"></a>${p.photoCredit ? `<figcaption class="px-4 py-2 text-xs text-stone-500">${esc(p.photoCredit)}</figcaption>` : ""}</figure><div class="p-6 md:p-8"><p class="text-xs font-bold uppercase tracking-wider text-amber-700">${esc(p.label)} · ${esc(p.city)}</p><h3 class="text-2xl mt-3" style="color:var(--forest)">${esc(p.name)}</h3><p class="text-stone-600 mt-3">${esc(p.desc)}</p><a class="inline-block mt-5 rounded-xl bg-emerald-900 text-white px-6 py-3 font-bold hover:bg-emerald-800" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Découvrir le lieu →</a></div></article>`).join('')}
 document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('active'));b.classList.add('active');renderPlaces(b.dataset.filter)}));
 
 function weekendDates() {
