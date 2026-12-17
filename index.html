@@ -48,7 +48,7 @@ select option {
 #dossier-noel,#a-la-une,#agenda,#autrefois,#insolite,#focus-ville,#people-du-41,#randonnees,#gastronomie,#incontournables,#participer{padding-top:24px;padding-bottom:24px}
 #dossier-noel .rounded-2xl,#participer .rounded-2xl{padding:16px}
 #a-la-une h2,#agenda h2,#autrefois h2,#insolite h2,#focus-ville h2,#people-du-41 h2,#randonnees h2,#gastronomie h2,#incontournables h2{font-size:26px;line-height:1.2}
-.e41-mobile-extra{display:none!important}
+
 .e41-mobile-story,#placesGrid article{display:grid!important;grid-template-columns:minmax(0,36%) minmax(0,1fr);margin-top:12px!important;align-items:start;border-radius:12px!important}
 .e41-mobile-story img,#placesGrid img{width:100%;height:110px!important;min-height:0!important;object-fit:contain;background:#e9e4d8}
 .e41-mobile-story figure,#placesGrid figure,#une-article figure{margin:0;width:100%}
@@ -58,8 +58,8 @@ select option {
 .e41-mobile-story p.text-stone-600,#placesGrid p.text-stone-600,#une-article p.text-stone-600,#focus-ville .grid>div>p.mt-5{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px}
 .e41-mobile-story a.inline-block,#placesGrid a.inline-block,#une-article a.inline-block,#focus-ville a.inline-block,#dossier-noel a.inline-block{padding:9px 12px;font-size:13px;margin-top:10px}
 #une-article img{height:180px!important;object-fit:contain}
-#focus-ville img{height:160px!important;min-height:0!important}
-#focus-ville .grid>div{padding:16px!important}
+#focus-ville img{height:110px!important;min-height:0!important}
+#focus-ville .e41-mobile-story>div{padding:12px!important}
 #gastronomie .grid{gap:10px}
 #gastronomie article{padding:14px!important}
 #gastronomie article p.my-4{margin:6px 0;font-size:13px}
@@ -70,6 +70,7 @@ select option {
 #eventsGrid article{padding:12px}
 #placesGrid{gap:10px}
 #autrefois .mt-8.text-center,#insolite .mt-8.text-center,#randonnees .mt-8.text-center,#focus-ville .mt-8.text-center,#gastronomie .mt-8.text-center,#incontournables .mt-8.text-center,#agenda .mt-8.text-center{margin-top:16px}
+.e41-mobile-story.e41-mobile-extra,#gastronomie article.e41-mobile-extra{display:none!important}
 }
 </style>
 <style id="e41-noel-deco">#accueil{position:relative}#accueil .e41-noel-garland{position:absolute;top:0;left:12px;width:min(34%,360px);height:auto;pointer-events:none;z-index:1;filter:drop-shadow(0 2px 3px #0005)}@media(max-width:767px){#accueil .e41-noel-garland{width:160px;left:6px}}</style>
@@ -212,7 +213,7 @@ q.addEventListener('focus',load);q.addEventListener('input',()=>{load();render()
 
       
 
-      <article class="bg-white rounded-2xl p-6 shadow-sm">
+      <article class="e41-mobile-extra bg-white rounded-2xl p-6 shadow-sm">
         <h3 class="text-xl font-bold">Moris</h3>
         <p class="text-emerald-800 mt-1">Vendôme</p>
         <p class="text-stone-600 my-4">
