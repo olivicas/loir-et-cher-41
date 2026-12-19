@@ -230,16 +230,6 @@
     "season": ""
   },
   {
-    "title": "Exposition au muséum d'histoire naturelle de Blois",
-    "city": "Blois",
-    "desc": "",
-    "startDate": "2026-11-02",
-    "endDate": "2026-12-18",
-    "url": "https://data.datatourisme.fr/15/f3e4228d-ae19-3ab7-88f2-87ae29a98fc6",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Visite insolite du château royal de Blois",
     "city": "Blois",
     "desc": "",
@@ -440,12 +430,12 @@
     "season": ""
   },
   {
-    "title": "Marché de Noël à Danzé",
-    "city": "Danzé",
+    "title": "Exposition au muséum d'histoire naturelle de Blois",
+    "city": "Blois",
     "desc": "",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-18",
-    "url": "https://data.datatourisme.fr/15/3533541a-b373-31fa-b303-63fcb6f63372",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-31",
+    "url": "https://data.datatourisme.fr/15/f3e4228d-ae19-3ab7-88f2-87ae29a98fc6",
     "category": "Événement",
     "season": ""
   },
