@@ -390,16 +390,6 @@
     "season": ""
   },
   {
-    "title": "Nuits du Donjon de Noël à Montrichard",
-    "city": "Montrichard Val de Cher",
-    "desc": "",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-19",
-    "url": "https://data.datatourisme.fr/15/09b3534b-c72e-3ff9-9c09-1fe75d1f1af5",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Abbaye on Ice à Vendôme",
     "city": "Vendôme",
     "desc": "",
@@ -510,22 +500,12 @@
     "season": ""
   },
   {
-    "title": "Concerts Candlelight  au château royal de Blois",
-    "city": "Blois",
+    "title": "Nuits du Donjon de Noël à Montrichard",
+    "city": "Montrichard Val de Cher",
     "desc": "",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "url": "https://data.datatourisme.fr/15/68fb2c59-9bc1-3f64-a033-1e91b4809d19",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Noël à la Maison de la bd de Blois",
-    "city": "Blois",
-    "desc": "",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "url": "https://data.datatourisme.fr/15/e9a09ed4-45b3-3aa1-9c0f-2cc787399ef1",
+    "startDate": "2026-12-20",
+    "endDate": "2027-01-02",
+    "url": "https://data.datatourisme.fr/15/09b3534b-c72e-3ff9-9c09-1fe75d1f1af5",
     "category": "Événement",
     "season": ""
   },
@@ -666,6 +646,16 @@
     "startDate": "2026-12-29",
     "endDate": "2026-12-29",
     "url": "https://data.datatourisme.fr/15/98909a1a-47ee-3e04-b842-7d05eb2db052",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Concerts Candlelight  au château royal de Blois",
+    "city": "Blois",
+    "desc": "",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-09",
+    "url": "https://data.datatourisme.fr/15/68fb2c59-9bc1-3f64-a033-1e91b4809d19",
     "category": "Événement",
     "season": ""
   },
