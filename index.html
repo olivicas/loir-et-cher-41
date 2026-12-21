@@ -315,6 +315,8 @@ const places=[
 {id:'romorantin',name:'Romorantin-Lanthenay',city:'Romorantin-Lanthenay',postal:'41200',type:'villes',label:'Ville & musées',desc:'Une ville au cœur de la Sologne, avec notamment le musée de Sologne et l’espace Matra.',img:'https://commons.wikimedia.org/wiki/Special:FilePath/La%20Sauldre%20%C3%A0%20Romorantin%20%28Loir-et-Cher%29%20%284144325645%29.jpg?width=900',url:'https://www.sologne-tourisme.fr/',map:'Romorantin-Lanthenay'}
 ];
 let events=[
+{"title":"Concert de Noël","city":"Vendôme","season":"Hiver","period":"Mardi 22 décembre · 20h30","startDate":"2026-12-22","endDate":"2026-12-22","priority":true,"desc":"Église Sainte-Marie-Madeleine. Ensemble D’Est en Ouest et chorale Le Bel Canto. 10 à 15 €, gratuit moins de 16 ans."},
+{"title":"Abbaye on Ice – Soirée DJ","city":"Vendôme","season":"Hiver","period":"Mercredi 23 décembre · 19h30–22h30","startDate":"2026-12-23","endDate":"2026-12-23","priority":true,"desc":"Patinoire du parvis Rochambeau. DJ Maxime Maître, costumes bienvenus, restauration sur place. 5 €."},
 {title:'Festival International des Jardins',city:'Chaumont-sur-Loire',season:'Printemps',period:'Habituellement d’avril à novembre',desc:'Créations paysagères et installations artistiques au domaine.'},
 {title:'Les Rendez-vous de l’Histoire',city:'Blois',season:'Automne',period:'Habituellement en octobre',desc:'Conférences, rencontres, cinéma et salon du livre autour de l’histoire.'},
 {title:'Festival de Chambord',city:'Chambord',season:'Été',period:'Programmation estivale',desc:'Concerts et rendez-vous musicaux dans le cadre du château.'},
@@ -375,10 +377,11 @@ function renderEvents() {
        const aujourdHui = new Date();
        const dateLocale = [aujourdHui.getFullYear(), String(aujourdHui.getMonth()+1).padStart(2,'0'), String(aujourdHui.getDate()).padStart(2,'0')].join('-');
        const list = events
-          .filter(e => !estUnMarche(e))
+          .filter(e => !estUnMarche(e) && !/^essai\b/i.test(e.title||''))
           .filter(e => !(e.endDate || e.startDate) || (e.endDate || e.startDate) >= dateLocale)
           .filter(e => f === 'all' || (f === 'weekend' ? estCeWeekend(e) : e.season === f))
           .sort((a,b) => {
+              if(!!a.priority!==!!b.priority)return a.priority?-1:1;
               const aWeekend = estCeWeekend(a), bWeekend = estCeWeekend(b);
               if (aWeekend !== bWeekend) return aWeekend ? -1 : 1;
               if (aWeekend && bWeekend) {
@@ -393,7 +396,7 @@ function renderEvents() {
 
     const w = weekendDates();
     const hasWeekend = list.some(estCeWeekend);
-    document.querySelector('#weekendHeading').textContent = hasWeekend ? 'Ce week-end : '+w.label : (f === 'all' || f === 'weekend' ? 'Aucune sortie datée pour le week-end des '+w.label+' dans notre agenda' : '');
+    document.querySelector('#weekendHeading').textContent = list.some(e=>e.priority) ? 'Les prochaines sorties à ne pas manquer' : hasWeekend ? 'Ce week-end : '+w.label : (f === 'all' || f === 'weekend' ? 'Aucune sortie datée pour le week-end des '+w.label+' dans notre agenda' : '');
     document.querySelector('#eventsGrid').innerHTML = list.slice(0, 3).map(e => `
         <article class="rounded-xl border border-white/15 bg-white/10 p-4">
             <span class="text-xs font-bold text-amber-300 uppercase">
