@@ -390,16 +390,6 @@
     "season": ""
   },
   {
-    "title": "Abbaye on Ice à Vendôme",
-    "city": "Vendôme",
-    "desc": "",
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-20",
-    "url": "https://data.datatourisme.fr/15/4b2d6efd-28aa-3023-ac30-47494f3646dc",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Exposition : Patrice Rat à Selommes",
     "city": "Selommes",
     "desc": "",
@@ -430,16 +420,6 @@
     "season": ""
   },
   {
-    "title": "La magie des fêtes s’invite dans les rues à Vendôme",
-    "city": "Vendôme",
-    "desc": "",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-20",
-    "url": "https://data.datatourisme.fr/15/78a8383a-4c7e-3e31-aee5-1ef0321eeb6c",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Exposition temporaire \"Les maîtres de l’évasion\" à la Maison de la Magie",
     "city": "Blois",
     "desc": "",
@@ -456,26 +436,6 @@
     "startDate": "2026-12-19",
     "endDate": "2026-12-24",
     "url": "https://data.datatourisme.fr/15/749e9900-6f2a-3855-8318-109c9e1e0e7c",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Visites guidées de la Commanderie Templière d'Arville",
-    "city": "Couëtron-au-Perche",
-    "desc": "",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-20",
-    "url": "https://data.datatourisme.fr/15/b7e0119e-001d-3f2d-a2b8-9b67e388cc3a",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Marché des Artisans d’Art du Vendômois à Vendôme",
-    "city": "Vendôme",
-    "desc": "",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-20",
-    "url": "https://data.datatourisme.fr/15/fa093c0e-2247-38cc-b5dc-ea882ac8ee14",
     "category": "Événement",
     "season": ""
   },
@@ -510,16 +470,6 @@
     "season": ""
   },
   {
-    "title": "Rando tombola à Prunay-Cassereau",
-    "city": "Prunay-Cassereau",
-    "desc": "",
-    "startDate": "2026-12-20",
-    "endDate": "2026-12-20",
-    "url": "https://data.datatourisme.fr/15/18a0168a-422d-3ad2-91e8-0710be118129",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Noël s'invite à la magnanerie de Bourré",
     "city": "Montrichard Val de Cher",
     "desc": "",
@@ -530,22 +480,22 @@
     "season": ""
   },
   {
-    "title": "Equifun de Noël",
-    "city": "La Chaussée-Saint-Victor",
-    "desc": "",
-    "startDate": "2026-12-20",
-    "endDate": "2026-12-20",
-    "url": "https://data.datatourisme.fr/15/e2432582-4561-3eea-a4a4-382e82877be8",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "\"Murmures nocturnes\" - Visite guidée au château royal de Blois",
     "city": "Blois",
     "desc": "",
     "startDate": "2026-12-21",
     "endDate": "2026-12-21",
     "url": "https://data.datatourisme.fr/15/5014785e-0390-37cf-b009-d05fa52d0a5c",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Abbaye on Ice à Vendôme",
+    "city": "Vendôme",
+    "desc": "",
+    "startDate": "2026-12-21",
+    "endDate": "2026-12-31",
+    "url": "https://data.datatourisme.fr/15/4b2d6efd-28aa-3023-ac30-47494f3646dc",
     "category": "Événement",
     "season": ""
   },
@@ -646,6 +596,16 @@
     "startDate": "2026-12-29",
     "endDate": "2026-12-29",
     "url": "https://data.datatourisme.fr/15/98909a1a-47ee-3e04-b842-7d05eb2db052",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Visites guidées de la Commanderie Templière d'Arville",
+    "city": "Couëtron-au-Perche",
+    "desc": "",
+    "startDate": "2027-01-02",
+    "endDate": "2027-01-03",
+    "url": "https://data.datatourisme.fr/15/b7e0119e-001d-3f2d-a2b8-9b67e388cc3a",
     "category": "Événement",
     "season": ""
   },
