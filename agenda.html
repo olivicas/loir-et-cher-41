@@ -80,6 +80,8 @@ function renderEvents() {
     )
 
          .sort((a, b) => {
+        const priority=e=>e.city==="Vendôme"&&["Concert de Noël","Abbaye on Ice – Soirée DJ"].includes(e.title)&&e.endDate>=new Date().toLocaleDateString("fr-CA",{timeZone:"Europe/Paris"})?1:0;
+        if(priority(a)!==priority(b))return priority(b)-priority(a);
         if (f === 'weekend') {
             const aWeekend = estCeWeekend(a) ? 1 : 0;
             const bWeekend = estCeWeekend(b) ? 1 : 0;
