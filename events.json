@@ -390,16 +390,6 @@
     "season": ""
   },
   {
-    "title": "Exposition : Patrice Rat à Selommes",
-    "city": "Selommes",
-    "desc": "",
-    "startDate": "2026-12-16",
-    "endDate": "2026-12-21",
-    "url": "https://data.datatourisme.fr/15/e66e8d06-256a-3b3b-ab7f-8c541e906ec1",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Contes et histoires",
     "city": "Le Controis-en-Sologne",
     "desc": "",
@@ -480,16 +470,6 @@
     "season": ""
   },
   {
-    "title": "\"Murmures nocturnes\" - Visite guidée au château royal de Blois",
-    "city": "Blois",
-    "desc": "",
-    "startDate": "2026-12-21",
-    "endDate": "2026-12-21",
-    "url": "https://data.datatourisme.fr/15/5014785e-0390-37cf-b009-d05fa52d0a5c",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Abbaye on Ice à Vendôme",
     "city": "Vendôme",
     "desc": "",
@@ -546,6 +526,16 @@
     "startDate": "2026-12-22",
     "endDate": "2026-12-22",
     "url": "https://data.datatourisme.fr/15/8abb9a73-8f31-35f7-9b37-ad09736f09e9",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "\"Murmures nocturnes\" - Visite guidée au château royal de Blois",
+    "city": "Blois",
+    "desc": "",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-23",
+    "url": "https://data.datatourisme.fr/15/5014785e-0390-37cf-b009-d05fa52d0a5c",
     "category": "Événement",
     "season": ""
   },
