@@ -70,16 +70,6 @@
     "season": ""
   },
   {
-    "title": "Le Petit marché à Saint-Firmin-des-Près",
-    "city": "Saint-Firmin-des-Prés",
-    "desc": "",
-    "startDate": "2026-01-02",
-    "endDate": "2026-12-31",
-    "url": "https://data.datatourisme.fr/15/73e859ec-234f-36e4-8890-dad3a790cf01",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Marché hebdomadaire de Selles-sur-Cher",
     "city": "Selles-sur-Cher",
     "desc": "",
@@ -510,26 +500,6 @@
     "season": ""
   },
   {
-    "title": "Marché d'avant-Noël",
-    "city": "Lamotte-Beuvron",
-    "desc": "",
-    "startDate": "2026-12-22",
-    "endDate": "2026-12-22",
-    "url": "https://data.datatourisme.fr/15/550c6569-6c05-3525-a38d-98eb59eb2a09",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Atelier famille – «Écusson en laine feutrée»",
-    "city": "Couëtron-au-Perche",
-    "desc": "",
-    "startDate": "2026-12-22",
-    "endDate": "2026-12-22",
-    "url": "https://data.datatourisme.fr/15/8abb9a73-8f31-35f7-9b37-ad09736f09e9",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "\"Murmures nocturnes\" - Visite guidée au château royal de Blois",
     "city": "Blois",
     "desc": "",
@@ -600,6 +570,36 @@
     "season": ""
   },
   {
+    "title": "Ciné-média à Savigny-sur-Braye",
+    "city": "Savigny-sur-Braye",
+    "desc": "",
+    "startDate": "2027-01-05",
+    "endDate": "2027-01-05",
+    "url": "https://data.datatourisme.fr/15/f552cac0-6a2a-36eb-bb75-887e587a5e68",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Exposition « À hauteur d’enfants » à Selommes",
+    "city": "Selommes",
+    "desc": "",
+    "startDate": "2027-01-05",
+    "endDate": "2027-01-27",
+    "url": "https://data.datatourisme.fr/15/dac79ca2-1359-33e7-a79d-fa7f82cabf61",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Exposition « Des crayons et des couleurs »  à Montoire-sur-le Loir",
+    "city": "Montoire-sur-le-Loir",
+    "desc": "",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-30",
+    "url": "https://data.datatourisme.fr/15/49481653-287a-3fd9-9bcb-aa415778790b",
+    "category": "Événement",
+    "season": ""
+  },
+  {
     "title": "Concerts Candlelight  au château royal de Blois",
     "city": "Blois",
     "desc": "",
@@ -610,12 +610,52 @@
     "season": ""
   },
   {
+    "title": "Marché de la Vallée-de-Ronsard à Couture-sur-Loir",
+    "city": "Vallée-de-Ronsard",
+    "desc": "",
+    "startDate": "2027-01-10",
+    "endDate": "2027-01-10",
+    "url": "https://data.datatourisme.fr/15/5dfbff5b-63a9-3530-bb16-32ee50d4dc53",
+    "category": "Événement",
+    "season": ""
+  },
+  {
     "title": "Atelier poterie-céramique à Boursay",
     "city": "Boursay",
     "desc": "",
     "startDate": "2027-01-11",
     "endDate": "2027-01-11",
     "url": "https://data.datatourisme.fr/15/f3782ab2-464f-3876-9951-4a4b2b39215e",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Clap 41 - La venue de l’avenir à Saint-Ouen",
+    "city": "Saint-Ouen",
+    "desc": "",
+    "startDate": "2027-01-12",
+    "endDate": "2027-01-12",
+    "url": "https://data.datatourisme.fr/15/3a542526-e346-3b35-9ef6-2f759c800232",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Ciné-média à Montoire-sur-le Loir",
+    "city": "Montoire-sur-le-Loir",
+    "desc": "",
+    "startDate": "2027-01-12",
+    "endDate": "2027-01-12",
+    "url": "https://data.datatourisme.fr/15/b5c87bb9-f7b0-3fcf-bd44-4d43d929231e",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "BB Bouquine à Savigny-sur-Braye",
+    "city": "Savigny-sur-Braye",
+    "desc": "",
+    "startDate": "2027-01-13",
+    "endDate": "2027-01-13",
+    "url": "https://data.datatourisme.fr/15/36f6366e-0000-387f-a456-1c78d05b4bc5",
     "category": "Événement",
     "season": ""
   },
@@ -640,12 +680,62 @@
     "season": ""
   },
   {
+    "title": "Exposition « Un cerveau dans toutes les têtes » à Selommes",
+    "city": "Selommes",
+    "desc": "",
+    "startDate": "2027-01-19",
+    "endDate": "2027-02-25",
+    "url": "https://data.datatourisme.fr/15/0c0be565-e44b-3cc0-be0f-93d117bfbdbe",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Clap 41 - Zootopie 2 à Tour-en-Sologne",
+    "city": "Tour-en-Sologne",
+    "desc": "",
+    "startDate": "2027-01-19",
+    "endDate": "2027-01-19",
+    "url": "https://data.datatourisme.fr/15/49bc5f1c-3a31-313e-a4ad-11a8e5acab7d",
+    "category": "Événement",
+    "season": ""
+  },
+  {
     "title": "Naturellement joueurs !",
     "city": "Blois",
     "desc": "",
     "startDate": "2027-01-21",
     "endDate": "2027-01-21",
     "url": "https://data.datatourisme.fr/15/1c1ea954-d982-3a47-bc3d-0608517fc733",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Nuits de la lecture à Selommes",
+    "city": "Selommes",
+    "desc": "",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-22",
+    "url": "https://data.datatourisme.fr/15/0ed87609-33bd-3ae6-8d6b-ce9ff3af5c2a",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Nuits de la lecture à Montoire-sur-le Loir",
+    "city": "Montoire-sur-le-Loir",
+    "desc": "",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-22",
+    "url": "https://data.datatourisme.fr/15/3b56725a-0bfb-3023-a63b-b43fad21ec58",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Nuits de la lecture à Vendôme",
+    "city": "Vendôme",
+    "desc": "",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-23",
+    "url": "https://data.datatourisme.fr/15/8c932301-07df-3ff0-bc77-36e11d8da974",
     "category": "Événement",
     "season": ""
   },
@@ -660,12 +750,102 @@
     "season": ""
   },
   {
+    "title": "Clap 41 - Goliath à Cheverny",
+    "city": "Cheverny",
+    "desc": "",
+    "startDate": "2027-01-26",
+    "endDate": "2027-01-26",
+    "url": "https://data.datatourisme.fr/15/722819f2-084a-332e-a570-fcb400b84455",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Le la couleur",
+    "city": "Romorantin-Lanthenay",
+    "desc": "",
+    "startDate": "2027-01-27",
+    "endDate": "2027-05-19",
+    "url": "https://data.datatourisme.fr/15/c71a9646-816c-34a3-a10d-5d9d6010a155",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Qui sommes-nous-je ?",
+    "city": "Romorantin-Lanthenay",
+    "desc": "",
+    "startDate": "2027-01-27",
+    "endDate": "2027-05-19",
+    "url": "https://data.datatourisme.fr/15/ab1a4a7d-b681-3343-82fe-036dc2fd4be4",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Le magicien de la fête foraine",
+    "city": "Romorantin-Lanthenay",
+    "desc": "",
+    "startDate": "2027-01-27",
+    "endDate": "2027-05-19",
+    "url": "https://data.datatourisme.fr/15/91708cdf-cb4c-315c-a1fe-65b50cf4ddc9",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Créa’Conte à Selommes",
+    "city": "Selommes",
+    "desc": "",
+    "startDate": "2027-01-27",
+    "endDate": "2027-01-27",
+    "url": "https://data.datatourisme.fr/15/45e57230-949f-35e7-afdd-4ff7ee45274c",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Le temps d'un café",
+    "city": "Romorantin-Lanthenay",
+    "desc": "",
+    "startDate": "2027-01-27",
+    "endDate": "2027-05-19",
+    "url": "https://data.datatourisme.fr/15/f42ce760-2765-3f67-b101-75e26ea125d3",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Qui a croqué ma pomme ?",
+    "city": "Romorantin-Lanthenay",
+    "desc": "",
+    "startDate": "2027-01-27",
+    "endDate": "2027-05-19",
+    "url": "https://data.datatourisme.fr/15/2014a73f-942c-3b0b-848f-38363e737016",
+    "category": "Événement",
+    "season": ""
+  },
+  {
     "title": "Le Siffleur",
     "city": "Romorantin-Lanthenay",
     "desc": "",
     "startDate": "2027-01-28",
     "endDate": "2027-01-28",
     "url": "https://data.datatourisme.fr/15/b4be558c-f965-332d-8df4-ed8a363a29be",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Atelier coloriage adultes à Montoire-sur-le Loir",
+    "city": "Montoire-sur-le-Loir",
+    "desc": "",
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-30",
+    "url": "https://data.datatourisme.fr/15/bbfa80d7-27d1-34f8-9113-983f71ea7c47",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Clap 41 - Zootopie 2 à Pontlevoy",
+    "city": "Pontlevoy",
+    "desc": "",
+    "startDate": "2027-02-09",
+    "endDate": "2027-02-09",
+    "url": "https://data.datatourisme.fr/15/17db0f88-2748-3a7a-a1ad-77a564a08cff",
     "category": "Événement",
     "season": ""
   },
@@ -680,12 +860,32 @@
     "season": ""
   },
   {
+    "title": "Clap 41 - Zootopie 2 à La-Ville-aux-Clerc",
+    "city": "La Ville-aux-Clercs",
+    "desc": "",
+    "startDate": "2027-02-16",
+    "endDate": "2027-02-16",
+    "url": "https://data.datatourisme.fr/15/68ef90a0-469d-345c-9ac5-2f2381a61d29",
+    "category": "Événement",
+    "season": ""
+  },
+  {
     "title": "Jérôme Commandeur",
     "city": "Romorantin-Lanthenay",
     "desc": "",
     "startDate": "2027-02-17",
     "endDate": "2027-02-17",
     "url": "https://data.datatourisme.fr/15/9a1f8183-3460-304b-8f61-da2873365434",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Clap 41 - Paddington au Pérou à CHAILLES",
+    "city": "Chailles",
+    "desc": "",
+    "startDate": "2027-02-23",
+    "endDate": "2027-02-23",
+    "url": "https://data.datatourisme.fr/15/17f8835b-3dd8-32c1-8a15-4c2a58f96e8d",
     "category": "Événement",
     "season": ""
   },
@@ -760,16 +960,6 @@
     "season": ""
   },
   {
-    "title": "J'aime la Nature Propre",
-    "city": "Vineuil",
-    "desc": "",
-    "startDate": "2027-03-06",
-    "endDate": "2027-03-06",
-    "url": "https://data.datatourisme.fr/15/c7558b5c-b99d-3d65-b8d9-4f701932c1b7",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Découvrir ou se perfectionner en Apiculture à Boursay",
     "city": "Boursay",
     "desc": "",
@@ -816,6 +1006,16 @@
     "startDate": "2027-03-13",
     "endDate": "2027-03-13",
     "url": "https://data.datatourisme.fr/15/c8a88896-7204-37a7-8ecb-31d2404ab867",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "J'aime la Nature Propre",
+    "city": "Vineuil",
+    "desc": "",
+    "startDate": "2027-03-13",
+    "endDate": "2027-03-13",
+    "url": "https://data.datatourisme.fr/15/c7558b5c-b99d-3d65-b8d9-4f701932c1b7",
     "category": "Événement",
     "season": ""
   },
