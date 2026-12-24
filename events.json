@@ -340,16 +340,6 @@
     "season": ""
   },
   {
-    "title": "Exposition « À la découverte de la science-fiction » à Selommes",
-    "city": "Selommes",
-    "desc": "",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-23",
-    "url": "https://data.datatourisme.fr/15/cc71c2be-7e91-399b-a8e4-af98454de709",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Noël aux Caves Monmousseau à Montrichard",
     "city": "Montrichard Val de Cher",
     "desc": "",
@@ -500,32 +490,22 @@
     "season": ""
   },
   {
-    "title": "\"Murmures nocturnes\" - Visite guidée au château royal de Blois",
-    "city": "Blois",
-    "desc": "",
-    "startDate": "2026-12-23",
-    "endDate": "2026-12-23",
-    "url": "https://data.datatourisme.fr/15/5014785e-0390-37cf-b009-d05fa52d0a5c",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Noël à Troglo Dégusto - Jeu \"La recette de Léandre le pâtissier\"",
-    "city": "Montrichard Val de Cher",
-    "desc": "",
-    "startDate": "2026-12-23",
-    "endDate": "2026-12-23",
-    "url": "https://data.datatourisme.fr/15/015ff5e8-cdd0-39d8-84df-69d5bea88b9d",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "ESSAI SALBRIS",
     "city": "Salbris",
     "desc": "",
     "startDate": "2026-12-26",
     "endDate": "2026-12-26",
     "url": "https://data.datatourisme.fr/15/dd5c8ca4-e673-3ccc-9504-97c63dc26192",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "\"Murmures nocturnes\" - Visite guidée au château royal de Blois",
+    "city": "Blois",
+    "desc": "",
+    "startDate": "2026-12-28",
+    "endDate": "2026-12-28",
+    "url": "https://data.datatourisme.fr/15/5014785e-0390-37cf-b009-d05fa52d0a5c",
     "category": "Événement",
     "season": ""
   },
@@ -546,6 +526,16 @@
     "startDate": "2026-12-28",
     "endDate": "2026-12-28",
     "url": "https://data.datatourisme.fr/15/e857ccd7-f155-368c-bcd5-1afa3f99e2ee",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Noël à Troglo Dégusto - Jeu \"La recette de Léandre le pâtissier\"",
+    "city": "Montrichard Val de Cher",
+    "desc": "",
+    "startDate": "2026-12-29",
+    "endDate": "2026-12-29",
+    "url": "https://data.datatourisme.fr/15/015ff5e8-cdd0-39d8-84df-69d5bea88b9d",
     "category": "Événement",
     "season": ""
   },
