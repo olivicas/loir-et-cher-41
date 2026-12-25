@@ -140,15 +140,13 @@ q.addEventListener('focus',load);q.addEventListener('input',()=>{load();render()
 </section>
 <section id="agenda" class="py-12" style="background:var(--forest);color:white">
  <div class="max-w-7xl mx-auto px-4">
-  <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-5"><div><p class="text-xs font-bold uppercase tracking-[.2em] text-amber-300">Sortir & bouger</p><h2 class="text-3xl md:text-4xl mt-2">Que faire ce week-end dans le 41 ?</h2><p class="text-sm text-stone-200 mt-2">Trois idées de sorties dans le Loir-et-Cher, avec les événements du week-end en priorité.</p></div><select id="seasonFilter" aria-label="Filtrer les sorties" class="hidden rounded-xl bg-white/10 border border-white/30 text-white px-4 py-3"><option class="text-stone-900" value="all">Toutes les saisons</option><option class="text-stone-900">Printemps</option><option class="text-stone-900">Été</option><option class="text-stone-900">Automne</option><option class="text-stone-900">Hiver</option>
-<option class="text-stone-900" value="weekend">Ce week-end</option>
-</select></div>
+  <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-5"><div><p class="text-xs font-bold uppercase tracking-[.2em] text-amber-300">Sortir & bouger</p><h2 class="text-3xl md:text-4xl mt-2">Que faire ce week-end dans le 41 ?</h2><p class="text-sm text-stone-200 mt-2">Notre sélection d’événements pour samedi et dimanche dans le Loir-et-Cher.</p></div></div>
   <!-- on-sort-41:start -->
-<article id="on-sort-dans-le-41" data-end-date="2026-12-27" class="rounded-2xl bg-white text-stone-800 p-5 md:p-8 mb-8 shadow-sm"><p class="text-xs font-bold uppercase tracking-widest text-emerald-800">Les rendez-vous</p><h3 class="text-3xl mt-2" style="color:var(--forest)">On sort dans le 41 ?</h3><p class="font-bold mt-2">Semaine du 21 au 27 décembre 2026</p><p class="mt-3">Deux rendez-vous festifs à Vendôme avant Noël.</p><div class="grid sm:grid-cols-2 gap-4 mt-6"><div class="rounded-xl border border-stone-200 p-4"><h4 class="font-bold text-lg text-emerald-900">Vendôme – Concert de Noël</h4><p class="font-semibold mt-2">Mardi 22 décembre 2026 · 20h30</p><p class="mt-2">Église Sainte-Marie-Madeleine. Chants traditionnels de l’Europe orientale par l’ensemble vocal D’Est en Ouest et la chorale Le Bel Canto. Tarifs : 10 à 15 €, gratuit pour les moins de 16 ans.</p></div><div class="rounded-xl border border-stone-200 p-4"><h4 class="font-bold text-lg text-emerald-900">Vendôme – Abbaye on Ice – Soirée DJ</h4><p class="font-semibold mt-2">Mercredi 23 décembre 2026 · 19h30–22h30</p><p class="mt-2">Patinoire, parvis Rochambeau. Soirée animée par Maxime Maître, costumes bienvenus, restauration sur place. Tarif : 5 €.</p></div></div><p class="text-xs text-stone-500 mt-5">Source : publication Facebook de la Ville de Vendôme, semaine du 21 au 27 décembre. Vérifiez les informations avant votre départ.</p></article>
+<!-- Les événements de la semaine restent dans l’agenda complet. -->
 <!-- on-sort-41:end -->
   <p id="weekendHeading" class="text-lg font-bold text-amber-300 mb-4"></p><div id="eventsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
   <div class="text-center mt-8"><a href="agenda.html" class="inline-block rounded-xl bg-amber-300 px-6 py-3 font-bold text-emerald-950">Consulter tout l’agenda →</a></div>
-  <p class="text-xs text-stone-300 mt-6">Les périodes indiquées sont des repères habituels, pas un calendrier confirmé pour l'année en cours. Consultez l'organisateur avant toute visite.</p>
+  <p class="text-xs text-stone-300 mt-6">Vérifiez les jours d’ouverture, horaires et tarifs auprès des organisateurs avant votre départ.</p>
  </div>
 </section>
 
@@ -309,15 +307,17 @@ function renderPlaces(filter='all'){const data=filter==='all'?['chambord','blois
 document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('active'));b.classList.add('active');renderPlaces(b.dataset.filter)}));
 
 function weekendDates() {
-    const today = new Date();
-    today.setHours(12,0,0,0);
-    const day = today.getDay();
+    const parts = new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+    const part = type => Number(parts.find(x=>x.type===type).value);
+    const today = new Date(Date.UTC(part('year'),part('month')-1,part('day'),12));
+    const day = today.getUTCDay();
     const saturday = new Date(today);
-    saturday.setDate(today.getDate() + (day === 0 ? -1 : (6-day+7)%7));
+    saturday.setUTCDate(today.getUTCDate() + (day === 0 ? -1 : (6-day+7)%7));
     const sunday = new Date(saturday);
-    sunday.setDate(saturday.getDate()+1);
-    const iso = d => [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
-    return {start:iso(saturday),end:iso(sunday),today:iso(today),label:saturday.toLocaleDateString('fr-FR',{day:'numeric',month:'long'})+' et '+sunday.toLocaleDateString('fr-FR',{day:'numeric',month:'long'})};
+    sunday.setUTCDate(saturday.getUTCDate()+1);
+    const iso = d => d.toISOString().slice(0,10);
+    const fmt = d => d.toLocaleDateString('fr-FR',{day:'numeric',month:'long',timeZone:'UTC'});
+    return {start:iso(saturday),end:iso(sunday),today:iso(today),label:fmt(saturday)+' et '+fmt(sunday)};
 }
 function estCeWeekend(e) {
     const w = weekendDates();
@@ -350,13 +350,10 @@ function eventDetails(e) {
 }
 
 function renderEvents() {
-       const f = document.querySelector('#seasonFilter').value;
-       const aujourdHui = new Date();
-       const dateLocale = [aujourdHui.getFullYear(), String(aujourdHui.getMonth()+1).padStart(2,'0'), String(aujourdHui.getDate()).padStart(2,'0')].join('-');
+       const w = weekendDates();
        const list = events
           .filter(e => !estUnMarche(e) && !/^essai\b/i.test(e.title||''))
-          .filter(e => !(e.endDate || e.startDate) || (e.endDate || e.startDate) >= dateLocale)
-          .filter(e => f === 'all' || (f === 'weekend' ? estCeWeekend(e) : e.season === f))
+          .filter(estCeWeekend)
           .sort((a,b) => {
               if(!!a.priority!==!!b.priority)return a.priority?-1:1;
               const aWeekend = estCeWeekend(a), bWeekend = estCeWeekend(b);
@@ -371,13 +368,11 @@ function renderEvents() {
               return (a.startDate || '').localeCompare(b.startDate || '');
           });
 
-    const w = weekendDates();
-    const hasWeekend = list.some(estCeWeekend);
-    document.querySelector('#weekendHeading').textContent = list.some(e=>e.priority) ? 'Les prochaines sorties à ne pas manquer' : hasWeekend ? 'Ce week-end : '+w.label : (f === 'all' || f === 'weekend' ? 'Aucune sortie datée pour le week-end des '+w.label+' dans notre agenda' : '');
+    document.querySelector('#weekendHeading').textContent = 'Ce week-end : '+w.label;
     document.querySelector('#eventsGrid').innerHTML = list.slice(0, 3).map(e => `
         <article class="rounded-xl border border-white/15 bg-white/10 p-4">
             <span class="text-xs font-bold text-amber-300 uppercase">
-                ${estCeWeekend(e) ? 'Ce week-end · ' : ''}${esc(e.season || 'Agenda')} · ${esc(e.period || 'Dates à confirmer')}
+                Ce week-end · ${esc(e.period || 'Horaires à vérifier')}
             </span>
 
             <h3 class="text-lg font-bold mt-2">${esc(e.title)}</h3>
@@ -390,10 +385,9 @@ function renderEvents() {
 
             ${eventDetails(e)}
         </article>
-    `).join('') || (f === 'weekend' ? '<p>Aucun événement confirmé pour le week-end à venir.</p>' : '<p>Aucun rendez-vous pour ce filtre.</p>');
+    `).join('') || '<p>Aucun événement daté pour ce week-end dans notre agenda. Consultez l’agenda complet pour les prochaines dates.</p>';
 }
 
-document.querySelector('#seasonFilter').addEventListener('change',renderEvents);
 async function chargerEvenementsAutomatiques() {
     try {
         const response = await fetch('./events.json', { cache: 'no-store' });
