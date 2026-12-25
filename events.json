@@ -400,16 +400,6 @@
     "season": ""
   },
   {
-    "title": "Visite guidée à la table de Chambord : vestiges et secrets de cuisine",
-    "city": "Chambord",
-    "desc": "",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-24",
-    "url": "https://data.datatourisme.fr/15/749e9900-6f2a-3855-8318-109c9e1e0e7c",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Nuits des lumières - Chouzy-sur-Cisse",
     "city": "Valloire-sur-Cisse",
     "desc": "",
@@ -436,16 +426,6 @@
     "startDate": "2026-12-20",
     "endDate": "2027-01-02",
     "url": "https://data.datatourisme.fr/15/09b3534b-c72e-3ff9-9c09-1fe75d1f1af5",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Noël s'invite à la magnanerie de Bourré",
-    "city": "Montrichard Val de Cher",
-    "desc": "",
-    "startDate": "2026-12-20",
-    "endDate": "2026-12-24",
-    "url": "https://data.datatourisme.fr/15/ae06ccaf-51a7-3c19-8c58-ede65e54bf3d",
     "category": "Événement",
     "season": ""
   },
@@ -480,12 +460,22 @@
     "season": ""
   },
   {
-    "title": "Stage d'équitation pendant les vacances de Noël !",
-    "city": "La Chaussée-Saint-Victor",
+    "title": "Visite guidée à la table de Chambord : vestiges et secrets de cuisine",
+    "city": "Chambord",
     "desc": "",
-    "startDate": "2026-12-21",
-    "endDate": "2026-12-24",
-    "url": "https://data.datatourisme.fr/15/0793c8c8-27c1-38e0-b7e4-b6eed0b9683c",
+    "startDate": "2026-12-26",
+    "endDate": "2026-12-31",
+    "url": "https://data.datatourisme.fr/15/749e9900-6f2a-3855-8318-109c9e1e0e7c",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Noël s'invite à la magnanerie de Bourré",
+    "city": "Montrichard Val de Cher",
+    "desc": "",
+    "startDate": "2026-12-26",
+    "endDate": "2026-12-31",
+    "url": "https://data.datatourisme.fr/15/ae06ccaf-51a7-3c19-8c58-ede65e54bf3d",
     "category": "Événement",
     "season": ""
   },
