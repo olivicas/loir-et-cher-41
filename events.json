@@ -140,16 +140,6 @@
     "season": ""
   },
   {
-    "title": "Marché hebdomadaire de Saint-Aignan",
-    "city": "Saint-Aignan",
-    "desc": "",
-    "startDate": "2026-01-03",
-    "endDate": "2026-12-26",
-    "url": "https://data.datatourisme.fr/15/c313b3b9-0329-3b3d-a1f0-f0babfd1540f",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Découvertes gastronomiques au Parc et Château de Beauregard à Cellettes",
     "city": "Cellettes",
     "desc": "",
@@ -466,16 +456,6 @@
     "startDate": "2026-12-26",
     "endDate": "2026-12-31",
     "url": "https://data.datatourisme.fr/15/ae06ccaf-51a7-3c19-8c58-ede65e54bf3d",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "ESSAI SALBRIS",
-    "city": "Salbris",
-    "desc": "",
-    "startDate": "2026-12-26",
-    "endDate": "2026-12-26",
-    "url": "https://data.datatourisme.fr/15/dd5c8ca4-e673-3ccc-9504-97c63dc26192",
     "category": "Événement",
     "season": ""
   },
