@@ -45,8 +45,8 @@ select option {
 <style>.e41-share{margin:24px auto;padding:18px;max-width:1100px;border:1px solid #d6ddd4;border-radius:14px;background:#fff;color:#173f32;font:600 14px/1.5 system-ui,sans-serif;box-sizing:border-box}.e41-share p{margin:0 0 10px;color:#173f32}.e41-share-links{display:flex;flex-wrap:wrap;gap:8px}.e41-share a,.e41-share button{display:inline-block;padding:8px 12px;border:1px solid #b7c8bc;border-radius:8px;background:#fff;color:#173f32;text-decoration:none;font:inherit;cursor:pointer}.e41-share a:hover,.e41-share button:hover{background:#e8ede5}.e41-share output{display:block;font-weight:400;margin-top:5px}</style><style>.e41-share-links a{display:inline-flex;align-items:center;gap:7px}.e41-share-links svg{flex-shrink:0;vertical-align:middle}</style><style>/* Accueil : deux articles maximum par rubrique éditoriale. */ #insolite article:nth-of-type(n+3),#autrefois article:nth-of-type(n+3){display:none}</style>
 <style id="e41-mobile-compact">
 @media (max-width:767px){
-#dossier-noel,#a-la-une,#agenda,#autrefois,#insolite,#focus-ville,#people-du-41,#randonnees,#gastronomie,#incontournables,#participer{padding-top:24px;padding-bottom:24px}
-#dossier-noel .rounded-2xl,#participer .rounded-2xl{padding:16px}
+#a-la-une,#agenda,#autrefois,#insolite,#focus-ville,#people-du-41,#randonnees,#gastronomie,#incontournables,#participer{padding-top:24px;padding-bottom:24px}
+#participer .rounded-2xl{padding:16px}
 #a-la-une h2,#agenda h2,#autrefois h2,#insolite h2,#focus-ville h2,#people-du-41 h2,#randonnees h2,#gastronomie h2,#incontournables h2{font-size:26px;line-height:1.2}
 
 .e41-mobile-story,#placesGrid article{display:grid!important;grid-template-columns:minmax(0,36%) minmax(0,1fr);margin-top:12px!important;align-items:start;border-radius:12px!important}
@@ -56,7 +56,7 @@ select option {
 .e41-mobile-story>div,#placesGrid article>div,#une-article>div{padding:12px!important;min-width:0}
 .e41-mobile-story h3,#placesGrid h3,#une-article h3,#focus-ville h3{font-size:18px;line-height:1.25;margin-top:6px}
 .e41-mobile-story p.text-stone-600,#placesGrid p.text-stone-600,#une-article p.text-stone-600,#focus-ville .grid>div>p.mt-5{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px}
-.e41-mobile-story a.inline-block,#placesGrid a.inline-block,#une-article a.inline-block,#focus-ville a.inline-block,#dossier-noel a.inline-block{padding:9px 12px;font-size:13px;margin-top:10px}
+.e41-mobile-story a.inline-block,#placesGrid a.inline-block,#une-article a.inline-block,#focus-ville a.inline-block{padding:9px 12px;font-size:13px;margin-top:10px}
 #une-article img{height:180px!important;object-fit:contain}
 #focus-ville img{height:110px!important;min-height:0!important}
 #focus-ville .e41-mobile-story>div{padding:12px!important}
@@ -129,8 +129,6 @@ function render(){const words=norm(q.value.trim()).split(/\s+/).filter(Boolean);
 async function load(){if(started)return;started=true;loading=true;const home=new URL('/',location.origin).href;seen.add(home);scan(document,home,true);render();try{const res=await fetch('/sitemap.xml',{cache:'no-cache'});if(res.ok){const xml=new DOMParser().parseFromString(await res.text(),'application/xml');xml.querySelectorAll('loc').forEach(n=>enqueue(n.textContent,home));}}catch{}while(queue.length){const batch=queue.splice(0,5);await Promise.all(batch.map(async url=>{try{const res=await fetch(url);if(!res.ok)throw Error();scan(new DOMParser().parseFromString(await res.text(),'text/html'),url);}catch{failed++;}}));render();}loading=false;render();}
 q.addEventListener('focus',load);q.addEventListener('input',()=>{load();render();});})();
 </script>
-
-<section id="dossier-noel" class="py-8 bg-[#f7f5ef]"><div class="max-w-7xl mx-auto px-4"><div class="rounded-2xl bg-[#173f32] text-white p-7 md:p-10"><p class="text-amber-300 text-xs uppercase tracking-widest font-bold">Dossier spécial • Décembre 2026</p><h2 class="text-3xl md:text-4xl mt-3">La magie de Noël dans le 41</h2><p class="mt-3">Marchés de Noël, châteaux illuminés et sorties en famille : préparez vos fêtes dans le Loir-et-Cher.</p><a class="inline-block mt-5 bg-amber-300 text-emerald-950 rounded-xl px-5 py-3 font-bold" href="noel-2026-loir-et-cher.html">Découvrir le dossier de Noël →</a></div></div></section>
 
 <section id="a-la-une" class="py-12 md:py-16 bg-white" aria-labelledby="une-titre">
  <div class="max-w-7xl mx-auto px-4">
