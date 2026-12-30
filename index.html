@@ -60,11 +60,10 @@ select option {
 #une-article img{height:180px!important;object-fit:contain}
 #focus-ville img{height:110px!important;min-height:0!important}
 #focus-ville .e41-mobile-story>div{padding:12px!important}
-#gastronomie .grid{gap:10px}
-#gastronomie article{padding:14px!important}
-#gastronomie article p.my-4{margin:6px 0;font-size:13px}
-#gastronomie article h3{font-size:18px}
-#gastronomie article a{font-size:13px}
+#gastronomie .e41-text-story{margin-top:12px!important;padding:12px;border-radius:12px!important}
+#gastronomie .e41-text-story h3{font-size:18px;line-height:1.25;margin-top:6px}
+#gastronomie .e41-text-story p.text-stone-600{font-size:13px}
+#gastronomie .e41-text-story a.inline-block{padding:9px 12px;font-size:13px;margin-top:10px}
 #on-sort-dans-le-41{display:none}
 #eventsGrid{gap:8px}
 #eventsGrid article{padding:12px}
@@ -72,7 +71,7 @@ select option {
 #autrefois .mt-8.text-center,#insolite .mt-8.text-center,#randonnees .mt-8.text-center,#focus-ville .mt-8.text-center,#people-du-41 .mt-8.text-center,#gastronomie .mt-8.text-center,#incontournables .mt-8.text-center,#agenda .mt-8.text-center{margin-top:16px}
 }
 </style>
-<style id="chicagault-card-layout">@media(max-width:767px){#une-article.chicagault-story img{height:110px!important}#gastronomie #chicagault-gastronomie{padding:0!important;margin-top:0!important}#gastronomie #chicagault-gastronomie h3{line-height:1.25}}</style>
+<style id="chicagault-card-layout">@media(max-width:767px){#une-article.chicagault-story img{height:110px!important}}</style>
 <style id="e41-autrefois-cards">/* Présentations du 41 autrefois : même format, y compris les prochains articles. */ #autrefois article.e41-mobile-story figure img{display:block;width:100%;object-fit:contain;background:#e9e4d8} @media(min-width:768px){#autrefois article.e41-mobile-story{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);align-items:start}#autrefois article.e41-mobile-story figure{width:100%;margin:0}#autrefois article.e41-mobile-story figure img{height:18rem}#autrefois article.e41-mobile-story figcaption{min-height:3.5rem}} @media(min-width:1024px){#autrefois article.e41-mobile-story figure img{height:20rem}}</style>
 </head>
 <body>
@@ -172,55 +171,22 @@ q.addEventListener('focus',load);q.addEventListener('input',()=>{load();render()
 
 
 
-<section id="gastronomie" class="py-10 md:py-12 px-4 bg-[#f7f5ef]">
-  <div class="max-w-6xl mx-auto">
-
-    <div class="text-center mb-10">
-      <p class="text-emerald-800 font-bold uppercase tracking-widest">
-        Saveurs du Loir-et-Cher
-      </p>
-      <h2 class="serif text-3xl md:text-4xl mt-3 mb-4">Gastronomie</h2>
-      <p class="text-stone-600 max-w-2xl mx-auto">Découvrez le Loir-et-Cher à travers ses saveurs : bonnes tables, spécialités locales, produits du terroir et recettes traditionnelles.</p>
-    </div>
-
-    <h3 class="serif text-2xl mb-4">Nos bonnes adresses</h3><div class="grid grid-cols-1 gap-6"><article id="chicagault-gastronomie" data-published="2026-12-25" class="chicagault-story e41-mobile-story bg-white rounded-3xl border border-stone-200 shadow-sm overflow-hidden md:flex"><figure class="m-0 w-full md:w-2/5 shrink-0"><a href="gastronomie-chicagault.html"><img class="block w-full h-auto object-contain" src="chicagault-photo-ancienne.webp" alt="Photographie ancienne d’une épicerie de village" width="1536" height="1050"></a><figcaption class="px-4 py-2 text-xs text-stone-500">Photographie ancienne fournie par le propriétaire du Chicagault</figcaption></figure><div class="p-6 md:p-8"><p class="text-xs font-bold uppercase tracking-wider text-amber-700">Gastronomie · 25 décembre 2026</p><h3 class="text-2xl mt-3 text-emerald-950">Chicagault – Une halte gourmande au pays des Templiers</h3><p class="text-stone-600 mt-3">Au Gault-du-Perche, découvrez une cuisine traditionnelle et familiale, à proximité de la Commanderie d’Arville. Une bonne adresse pour prolonger votre escapade dans le Perche.</p><a class="inline-block mt-5 rounded-xl bg-emerald-900 text-white px-6 py-3 font-bold" href="gastronomie-chicagault.html">Lire l’article →</a></div></article><article class="bg-white rounded-2xl p-6 shadow-sm"><h3 class="text-xl font-bold">Osteria N.5</h3><p class="text-emerald-800 mt-1">Vendôme</p><p class="text-stone-600 my-4">Une adresse italienne à Vendôme. Budget indicatif : 30 à 40 € par personne. Réservation conseillée auprès du restaurant.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Osteria+N.5+Vendome" target="_blank" rel="noopener noreferrer" class="font-bold text-emerald-800">Découvrir l'adresse →</a></article>
-
-      
-
-      
-
-      
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        
-
-    </div>
-<div class="text-center mt-8"><a href="restaurants.html" class="inline-block rounded-xl bg-emerald-900 text-white px-6 py-3 font-bold hover:bg-emerald-800">Voir tous les restaurants →</a></div>
-<div class="text-center mt-4"><a href="recette-creusiot-solognot.html" class="font-bold text-emerald-800 underline underline-offset-4">Les recettes du 41 : le creusiot solognot →</a></div></div></section>
+<section id="gastronomie" class="py-10 md:py-12 bg-[#f7f5ef]">
+ <div class="max-w-7xl mx-auto px-4">
+  <p class="text-xs font-bold uppercase tracking-[.2em] text-amber-700">Saveurs du Loir-et-Cher</p>
+  <h2 class="text-3xl md:text-4xl mt-2" style="color:var(--forest)">Gastronomie</h2>
+  <p class="text-stone-600 mt-4 max-w-3xl">Découvrez le Loir-et-Cher à travers ses saveurs : bonnes tables, spécialités locales, produits du terroir et recettes traditionnelles.</p>
+  <article id="chicagault-gastronomie" data-published="2026-12-25" class="chicagault-story e41-mobile-story bg-white rounded-3xl border border-stone-200 shadow-sm overflow-hidden mt-8 md:flex">
+   <figure class="m-0 w-full md:w-2/5 shrink-0"><a href="gastronomie-chicagault.html"><img class="block w-full h-72 lg:h-80 object-contain bg-[#e9e4d8]" src="chicagault-photo-ancienne.webp" alt="Photographie ancienne d’une épicerie de village" width="1536" height="1050" loading="lazy" decoding="async"></a><figcaption class="px-4 py-2 text-xs text-stone-500">Photographie ancienne fournie par le propriétaire du Chicagault</figcaption></figure>
+   <div class="p-6 md:p-8"><p class="text-xs font-bold uppercase tracking-wider text-amber-700">Gastronomie · <time datetime="2026-12-25">25 décembre 2026</time></p><h3 class="text-2xl mt-3" style="color:var(--forest)">Chicagault – Une halte gourmande au pays des Templiers</h3><p class="text-stone-600 mt-3">Au Gault-du-Perche, découvrez une cuisine traditionnelle et familiale, à proximité de la Commanderie d’Arville. Une bonne adresse pour prolonger votre escapade dans le Perche.</p><a class="inline-block mt-5 rounded-xl bg-emerald-900 text-white px-6 py-3 font-bold" href="gastronomie-chicagault.html">Lire l’article →</a></div>
+  </article>
+  <article class="e41-text-story bg-white rounded-3xl border border-stone-200 shadow-sm overflow-hidden mt-8 p-6 md:p-8">
+   <p class="text-xs font-bold uppercase tracking-wider text-amber-700">Gastronomie · Vendôme</p><h3 class="text-2xl mt-3" style="color:var(--forest)">Osteria N.5</h3><p class="text-stone-600 mt-3">Une adresse italienne à Vendôme. Budget indicatif : 30 à 40 € par personne. Réservation conseillée auprès du restaurant.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Osteria+N.5+Vendome" target="_blank" rel="noopener noreferrer" class="inline-block mt-5 rounded-xl bg-emerald-900 text-white px-6 py-3 font-bold hover:bg-emerald-800">Découvrir l’adresse →</a>
+  </article>
+  <div class="mt-8 text-center"><a href="restaurants.html" class="inline-block rounded-xl bg-emerald-900 text-white px-6 py-3 font-bold hover:bg-emerald-800">Voir tous les restaurants →</a></div>
+  <div class="text-center mt-4"><a href="recette-creusiot-solognot.html" class="font-bold text-emerald-800 underline underline-offset-4">Les recettes du 41 : le creusiot solognot →</a></div>
+ </div>
+</section>
 <section id="incontournables" class="py-12 bg-[#eeece4]">
  <div class="max-w-7xl mx-auto px-4">
   <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-6"><div><p class="text-xs font-bold uppercase tracking-[.2em] text-amber-700">Patrimoine & découvertes</p><h2 class="text-3xl md:text-4xl mt-2" style="color:var(--forest)">Les incontournables du 41</h2></div><div id="placeFilters" class="hidden"><button class="pill active" data-filter="all">Tout voir</button><button class="pill" data-filter="chateaux">Châteaux</button><button class="pill" data-filter="nature">Nature & loisirs</button><button class="pill" data-filter="villes">Villes & villages</button></div></div>
