@@ -460,32 +460,22 @@
     "season": ""
   },
   {
-    "title": "Noël à Troglo Dégusto - Jeu \"La recette de Léandre le pâtissier\"",
-    "city": "Montrichard Val de Cher",
-    "desc": "",
-    "startDate": "2026-12-29",
-    "endDate": "2026-12-29",
-    "url": "https://data.datatourisme.fr/15/015ff5e8-cdd0-39d8-84df-69d5bea88b9d",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Atelier famille – «Couronne des rois»",
-    "city": "Couëtron-au-Perche",
-    "desc": "",
-    "startDate": "2026-12-29",
-    "endDate": "2026-12-29",
-    "url": "https://data.datatourisme.fr/15/98909a1a-47ee-3e04-b842-7d05eb2db052",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "\"Murmures nocturnes\" - Visite guidée au château royal de Blois",
     "city": "Blois",
     "desc": "",
     "startDate": "2026-12-30",
     "endDate": "2026-12-30",
     "url": "https://data.datatourisme.fr/15/5014785e-0390-37cf-b009-d05fa52d0a5c",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "Noël à Troglo Dégusto - Jeu \"La recette de Léandre le pâtissier\"",
+    "city": "Montrichard Val de Cher",
+    "desc": "",
+    "startDate": "2026-12-30",
+    "endDate": "2026-12-30",
+    "url": "https://data.datatourisme.fr/15/015ff5e8-cdd0-39d8-84df-69d5bea88b9d",
     "category": "Événement",
     "season": ""
   },
