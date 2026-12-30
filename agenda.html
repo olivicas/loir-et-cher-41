@@ -46,12 +46,11 @@ function estCeWeekend(evenement) {
            evenement.endDate >= formatDate(samedi);
 }
 function estUnMarche(evenement) {
-    const texte = [
-        evenement.title,
-        evenement.category
-    ].filter(Boolean).join(' ').toLowerCase();
-
-    return /march[eé]|market/i.test(texte);
+    const titre = (evenement.title || '').toLocaleLowerCase('fr-FR');
+    const texte = [titre, evenement.category].filter(Boolean).join(' ');
+    const special = /brocante|vide[-\s]grenier|march[eé] (?:de no[eë]l|artisanal|gourmand|festif|aux puces|des cr[eé]ateurs)/i.test(titre);
+    const commerce = /marché|\bmarket\b|\bmarche\s+(?:hebdomadaire|bio|percheron|de producteurs|alimentaire)/i.test(texte);
+    return commerce && !special;
 }
 
 function publicEventUrl(e) {
