@@ -450,36 +450,6 @@
     "season": ""
   },
   {
-    "title": "Visite aux flambeaux à la Commanderie templière d'Arville",
-    "city": "Couëtron-au-Perche",
-    "desc": "",
-    "startDate": "2026-12-28",
-    "endDate": "2026-12-30",
-    "url": "https://data.datatourisme.fr/15/7d386545-f9d8-3c2a-8fe5-a56621759ace",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "\"Murmures nocturnes\" - Visite guidée au château royal de Blois",
-    "city": "Blois",
-    "desc": "",
-    "startDate": "2026-12-30",
-    "endDate": "2026-12-30",
-    "url": "https://data.datatourisme.fr/15/5014785e-0390-37cf-b009-d05fa52d0a5c",
-    "category": "Événement",
-    "season": ""
-  },
-  {
-    "title": "Noël à Troglo Dégusto - Jeu \"La recette de Léandre le pâtissier\"",
-    "city": "Montrichard Val de Cher",
-    "desc": "",
-    "startDate": "2026-12-30",
-    "endDate": "2026-12-30",
-    "url": "https://data.datatourisme.fr/15/015ff5e8-cdd0-39d8-84df-69d5bea88b9d",
-    "category": "Événement",
-    "season": ""
-  },
-  {
     "title": "Visites guidées de la Commanderie Templière d'Arville",
     "city": "Couëtron-au-Perche",
     "desc": "",
@@ -756,6 +726,16 @@
     "startDate": "2027-01-30",
     "endDate": "2027-01-30",
     "url": "https://data.datatourisme.fr/15/bbfa80d7-27d1-34f8-9113-983f71ea7c47",
+    "category": "Événement",
+    "season": ""
+  },
+  {
+    "title": "\"Murmures nocturnes\" - Visite guidée au château royal de Blois",
+    "city": "Blois",
+    "desc": "",
+    "startDate": "2027-02-06",
+    "endDate": "2027-03-07",
+    "url": "https://data.datatourisme.fr/15/5014785e-0390-37cf-b009-d05fa52d0a5c",
     "category": "Événement",
     "season": ""
   },
